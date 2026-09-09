@@ -16,8 +16,8 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/mycr0ft/sysml-canvas"
-Repository = "https://github.com/mycr0ft/sysml-canvas"
+Homepage = "https://github.com/mycr0ft/sysml_canvas"
+Repository = "https://github.com/mycr0ft/sysml_canvas"
 
 [project.scripts]
 sysml-canvas = "example:main"

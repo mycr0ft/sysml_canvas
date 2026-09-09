@@ -64,8 +64,8 @@ brew install cairo gobject-introspection gtk4
 ### Install with Poetry
 
 ```bash
-git clone https://github.com/mycr0ft/sysml-canvas.git
-cd sysml-canvas
+git clone https://github.com/mycr0ft/sysml_canvas.git
+cd sysml_canvas
 poetry install
 ```
 

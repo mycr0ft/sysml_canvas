@@ -1,8 +1,12 @@
-# Gaphas SysML v2
+# SysML Canvas
 
-A prototype diagramming tool for SysML v2 that bridges textual notation with
-graphical diagrams using [sysmlpy](https://pypi.org/project/sysmlpy/) and
-[gaphas](https://gaphas.readthedocs.io/).
+Interactive SysML v2 diagrams with human judgement — place, arrange, and style
+elements by hand while the model stays machine-true.
+
+[sysmlpy](https://pypi.org/project/sysmlpy/) parses your SysML v2 text and
+keeps it the source of semantic truth; [gaphas](https://gaphas.readthedocs.io/)
+gives you a canvas where the visual layer is yours to judge. Layout, color,
+geometry, and emphasis are human decisions — the semantics never are.
 
 ## Overview
 
@@ -60,8 +64,8 @@ brew install cairo gobject-introspection gtk4
 ### Install with Poetry
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/gaphas-sysmlv2.git
-cd gaphas-sysmlv2
+git clone https://github.com/mycr0ft/sysml-canvas.git
+cd sysml-canvas
 poetry install
 ```
 
@@ -111,7 +115,7 @@ poetry run pytest tests/ -v
 ## Architecture
 
 ```
-sysml_diagrammer/
+sysml_canvas/
 ├── __init__.py
 ├── model_extractor.py      # Parse SysML v2 text, extract elements/relationships
 ├── renderer.py             # Matplotlib-based static rendering

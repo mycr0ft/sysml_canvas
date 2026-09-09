@@ -33,8 +33,8 @@ from gaphas.view import GtkView
 
 import math
 
-from sysml_diagrammer import ModelExtractor
-from sysml_diagrammer.diagram_state import DiagramState
+from sysml_canvas import ModelExtractor
+from sysml_canvas.diagram_state import DiagramState
 
 
 def _hex_to_rgb(hex_color: str) -> tuple[float, float, float]:

@@ -1,7 +1,7 @@
 """Tests for the SysML v2 Diagrammer"""
 
 import pytest
-from sysml_diagrammer import ModelExtractor, DiagramElement, DiagramRelationship
+from sysml_canvas import ModelExtractor, DiagramElement, DiagramRelationship
 
 
 def test_model_extractor_basic():

@@ -5,8 +5,8 @@ import os
 import tempfile
 
 import pytest
-from sysml_diagrammer import ModelExtractor
-from sysml_diagrammer.diagram_state import DiagramState, ElementStyle, RelationshipStyle
+from sysml_canvas import ModelExtractor
+from sysml_canvas.diagram_state import DiagramState, ElementStyle, RelationshipStyle
 
 
 def test_element_style_defaults():

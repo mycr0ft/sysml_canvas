@@ -12,7 +12,7 @@ This demonstrates how to:
 import matplotlib
 matplotlib.use('Agg')  # Use non-interactive backend
 
-from sysml_diagrammer import ModelExtractor, DiagramRenderer
+from sysml_canvas import ModelExtractor, DiagramRenderer
 
 # Example SysML v2 model
 SYSML_EXAMPLE = """

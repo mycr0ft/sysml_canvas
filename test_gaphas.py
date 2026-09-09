@@ -12,7 +12,7 @@ import cairo
 from gaphas import Canvas, Element, Line
 from gaphas.painter import ItemPainter
 
-from sysml_diagrammer import ModelExtractor
+from sysml_canvas import ModelExtractor
 
 
 class SysMLPartItem(Element):

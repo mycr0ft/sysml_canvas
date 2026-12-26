@@ -7,9 +7,9 @@ authors = [
 ]
 readme = "README.md"
 license = {text = "Apache-2.0"}
-requires-python = ">=3.11,<3.14.1 || >3.14.1,<4.0"
+requires-python = ">=3.11,!=3.14.1"
 dependencies = [
-    "sysmlpy (>=0.91.0,<0.92.0)",
+    "sysmlpy (>=0.91.0)",
     "matplotlib (>=3.11.1,<4.0.0)",
     "networkx (>=3.6.1,<4.0.0)",
     "gaphas (>=5.1.2,<6.0.0)"

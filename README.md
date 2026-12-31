@@ -143,7 +143,8 @@ test_gaphas.py              # Headless gaphas test
 
 Copyright © 2025
 
-Licensed under the [Apache License 2.0](LICENSES/Apache-2.0.txt).
+Licensed under the [Apache License 2.0](LICENSE) (full text also at
+`LICENSES/Apache-2.0.txt`).
 
 This project uses [gaphas](https://github.com/gaphor/gaphas) (Apache 2.0) and
 [sysmlpy](https://pypi.org/project/sysmlpy/).

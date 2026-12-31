@@ -6,8 +6,9 @@ authors = [
     {name = "Jon R. Fox", email = "drjonfox@gmail.com"}
 ]
 readme = "README.md"
-license = {text = "Apache-2.0"}
-requires-python = ">=3.11,!=3.14.1"
+license = "Apache-2.0"
+license-files = ["LICENSE", "LICENSES/Apache-2.0.txt"]
+requires-python = ">=3.11,<4.0,!=3.14.1"
 dependencies = [
     "sysmlpy (>=0.91.0)",
     "matplotlib (>=3.11.1,<4.0.0)",
